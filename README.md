@@ -84,6 +84,15 @@ Sat Dec 02 2023 - *Boost your terminal productivity with Oh My Zsh, powerlevel10
 <!-- YOUTUBE-VIDEO-LIST:START -->
 
 <div style="margin-bottom: 20px;">
+  <img src="https://img.youtube.com/vi/mQuJFSpdySc/hqdefault.jpg" alt="Writing code got easier. Shipping it feels harder with Matt Wicks" width="140px">
+  <p>
+    <a href="https://www.youtube.com/watch?v=mQuJFSpdySc">Writing code got easier. Shipping it feels harder with Matt Wicks</a><br>
+    Fri Dec 18 2026
+  </p>
+</div>
+      
+
+<div style="margin-bottom: 20px;">
   <img src="https://img.youtube.com/vi/iQ3CP8wmW9Y/hqdefault.jpg" alt="Meeting Recordings: How to Get Consent Right | Matt Wicks | SSW Rules" width="140px">
   <p>
     <a href="https://www.youtube.com/watch?v=iQ3CP8wmW9Y">Meeting Recordings: How to Get Consent Right | Matt Wicks | SSW Rules</a><br>
@@ -159,15 +168,6 @@ Sat Dec 02 2023 - *Boost your terminal productivity with Oh My Zsh, powerlevel10
   <img src="https://img.youtube.com/vi/2DQ7_ocNkTI/hqdefault.jpg" alt="Mastering Solution Architecture | John Brondum & Matt Wicks | Slash New 2025" width="140px">
   <p>
     <a href="https://www.youtube.com/watch?v=2DQ7_ocNkTI">Mastering Solution Architecture | John Brondum & Matt Wicks | Slash New 2025</a><br>
-    Wed Sep 10 2025
-  </p>
-</div>
-      
-
-<div style="margin-bottom: 20px;">
-  <img src="https://img.youtube.com/vi/BrSo-4v7_Xc/hqdefault.jpg" alt="Ransomware Drills & IR Plans: How Ready Is Your Org? | Matt WIcks & Kat McCrabb | Slash New 2025" width="140px">
-  <p>
-    <a href="https://www.youtube.com/watch?v=BrSo-4v7_Xc">Ransomware Drills & IR Plans: How Ready Is Your Org? | Matt WIcks & Kat McCrabb | Slash New 2025</a><br>
     Wed Sep 10 2025
   </p>
 </div>
